@@ -1,0 +1,31 @@
+{
+  "Dataset_Scale": {
+    "Total_Orders": 3421083,
+    "Unique_Customers": 206209,
+    "Product_Catalog": 49688,
+    "Total_Transactions": 33819106,
+    "Departments": 21,
+    "Aisles": 134
+  },
+  "Customer_Behavior": {
+    "Avg_Orders_per_Customer": 16.59,
+    "Median_Orders_per_Customer": 10,
+    "Avg_Basket_Size": 10.11,
+    "Median_Basket_Size": 8,
+    "Overall_Reorder_Rate": 59.0,
+    "Median_Days_Between_Orders": 7
+  },
+  "Customer_Concentration": {
+    "Top_20_Percent_Customers": 41241,
+    "Top_20_Order_Share": 52.6,
+    "Top_10_Percent_Customers": 20620,
+    "Top_10_Order_Share": 34.6
+  },
+  "Temporal_Patterns": {
+    "Peak_Day": "Sunday",
+    "Peak_Hour": 10,
+    "Weekend_Orders_Pct": 30.7
+  },
+  "Top_Department": "produce",
+  "Top_Product": "Banana"
+}

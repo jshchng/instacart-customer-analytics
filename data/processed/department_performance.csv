@@ -1,0 +1,22 @@
+department,Total_Orders,Reorder_Rate,Unique_Products,Order_Share
+produce,9479291,0.65,1684,29.2
+dairy eggs,5414016,0.67,3448,16.7
+snacks,2887550,0.574,6263,8.9
+beverages,2690129,0.653,4363,8.3
+frozen,2236432,0.542,4007,6.9
+pantry,1875577,0.347,5370,5.8
+bakery,1176787,0.628,1516,3.6
+canned goods,1068058,0.457,2092,3.3
+deli,1051249,0.608,1322,3.2
+dry goods pasta,866627,0.461,1858,2.7
+household,738666,0.402,3083,2.3
+breakfast,709569,0.561,1114,2.2
+meat seafood,708931,0.568,907,2.2
+personal care,447123,0.321,6563,1.4
+babies,423802,0.579,1081,1.3
+international,269253,0.369,1139,0.8
+alcohol,153696,0.57,1054,0.5
+pets,97724,0.601,972,0.3
+missing,69145,0.396,1255,0.2
+other,36291,0.408,548,0.1
+bulk,34573,0.577,38,0.1

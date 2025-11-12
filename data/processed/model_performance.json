@@ -1,0 +1,102 @@
+{
+  "churn_model": {
+    "model_name": "XGBoost",
+    "metrics": {
+      "accuracy": 0.9213883850339718,
+      "precision": 0.5868471282318237,
+      "recall": 0.9505340078695896,
+      "f1_score": 0.7256732110288595,
+      "roc_auc": 0.9676082626441931
+    },
+    "feature_importance": [
+      {
+        "feature": "variety_ratio",
+        "importance": 0.3859104812145233
+      },
+      {
+        "feature": "unique_products",
+        "importance": 0.16970007121562958
+      },
+      {
+        "feature": "total_items",
+        "importance": 0.1696222871541977
+      },
+      {
+        "feature": "items_per_order",
+        "importance": 0.13230513036251068
+      },
+      {
+        "feature": "avg_basket_size",
+        "importance": 0.07655926793813705
+      },
+      {
+        "feature": "reorder_rate",
+        "importance": 0.029655057936906815
+      },
+      {
+        "feature": "unique_departments",
+        "importance": 0.019599415361881256
+      },
+      {
+        "feature": "order_regularity",
+        "importance": 0.010971981100738049
+      },
+      {
+        "feature": "dept_coverage",
+        "importance": 0.0028601607773452997
+      },
+      {
+        "feature": "recency_days",
+        "importance": 0.0028161206282675266
+      }
+    ],
+    "high_risk_customers": 76137
+  },
+  "reorder_model": {
+    "metrics": {
+      "accuracy": 0.9062271513341696,
+      "precision": 0.29979879275653926,
+      "recall": 0.39088069956277327,
+      "f1": 0.3393341286194556,
+      "roc_auc": 0.814497141306761
+    },
+    "feature_importance": [
+      {
+        "feature": "times_ordered",
+        "importance": 0.4988638162612915
+      },
+      {
+        "feature": "user_total_orders",
+        "importance": 0.20979197323322296
+      },
+      {
+        "feature": "product_reorder_rate",
+        "importance": 0.07053709775209427
+      },
+      {
+        "feature": "user_overall_reorder_rate",
+        "importance": 0.0673433318734169
+      },
+      {
+        "feature": "user_unique_products",
+        "importance": 0.06566431373357773
+      },
+      {
+        "feature": "product_popularity",
+        "importance": 0.04805901646614075
+      },
+      {
+        "feature": "avg_cart_position",
+        "importance": 0.0397404208779335
+      },
+      {
+        "feature": "times_reordered",
+        "importance": 0.0
+      },
+      {
+        "feature": "user_reorder_rate",
+        "importance": 0.0
+      }
+    ]
+  }
+}

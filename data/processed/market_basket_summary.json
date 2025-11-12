@@ -1,0 +1,21 @@
+{
+  "analysis_date": "2025-11-11",
+  "orders_analyzed": 100000,
+  "products_analyzed": 100,
+  "frequent_itemsets_found": 130,
+  "association_rules_total": 58,
+  "strong_rules": 6,
+  "estimated_cross_sell_opportunity": "$647,898",
+  "top_product_pair": {
+    "if_buys": "Organic Large Extra Fancy Fuji Apple",
+    "then_buys": "Bag of Organic Bananas",
+    "confidence": 0.3290543431750107,
+    "lift": 2.053283343721612
+  },
+  "top_department_pair": {
+    "dept1": "alcohol",
+    "dept2": "other",
+    "lift": 3.1024167492707804,
+    "co_purchases": 2994
+  }
+}

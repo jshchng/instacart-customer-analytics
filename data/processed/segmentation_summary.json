@@ -1,0 +1,28 @@
+{
+  "optimal_k": 4,
+  "silhouette_score": 0.28850929391109564,
+  "total_customers": 206209,
+  "segments": {
+    "Loyal Regulars": {
+      "customer_count": 114463,
+      "customer_share_pct": 55.5,
+      "value_share_pct": 83.7,
+      "avg_orders": 17.0,
+      "avg_reorder_rate": 0.5158662793866964
+    },
+    "Casual Shoppers": {
+      "customer_count": 85260,
+      "customer_share_pct": 41.3,
+      "value_share_pct": 15.4,
+      "avg_orders": 7.0,
+      "avg_reorder_rate": 0.3615177629417716
+    },
+    "At Risk": {
+      "customer_count": 6486,
+      "customer_share_pct": 3.1,
+      "value_share_pct": 0.9,
+      "avg_orders": 4.0,
+      "avg_reorder_rate": 0.27053442368921304
+    }
+  }
+}
